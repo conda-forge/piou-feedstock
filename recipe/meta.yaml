@@ -1,5 +1,5 @@
 {% set name = "piou" %}
-{% set version = "0.38.3" %}
+{% set version = "0.38.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Andarius/piou/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 41d9a8464211e0b830aca3677a76acf93969cf02f58a8192cfd0736c90315950
+  sha256: 358225667ee3ad18fe7fdb1dac2f03e1df7dee37073518b58be4f115da779194
 
 
 build:
